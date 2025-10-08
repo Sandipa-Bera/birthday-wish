@@ -1,0 +1,119 @@
+body{
+   font-family: "Happy Monkey", system-ui;
+   text-align: center;
+   background-color: #EFB0C9;
+   color:aliceblue;
+   margin:0;
+   
+}
+h1, .age, .d.o.b{
+  text-shadow: 0 0 1px black;
+}
+.age, .date{
+  background-color: #a2d2ff;
+  padding :3px 10px;
+  border-radius: 5px;
+  margin: 10px 0 6px 0;
+}
+
+#img{
+  height:200px;
+  width:200px;
+  border-radius: 50%;
+  background-image: contain;
+  border: 5px #a2d2ff solid;
+}
+#header{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#gift{
+  height: 500px;
+  width: 400px;
+  margin-top: 10px;
+  background-image: url("https://images.unsplash.com/photo-1592903297149-37fb25202dfa?q=80&w=2030&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size: cover;
+  border:solid 5px white;
+  border-radius: 10px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#gift:hover{
+  background-image: url("https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGc1MTMzaXlvd3l4NWlnYnphN2h1M3d4bjRxdG45bnB4cmw5cnNlbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Xgm5k3TOtUlXkgpt8v/giphy.gif");
+  background-size: cover;
+  transition: background-image 0.5s ease-in-out;
+}
+
+#gift-hint{
+  margin-top:10px;
+}
+
+#gift-title{
+  margin-top: px;
+  margin-bottom: 0;
+}
+#cute,#hot,#another-gift{
+  height: 500px;
+  width: 400px;
+  margin-top: 10px;
+  background-image: url("https://images.unsplash.com/photo-1592903297149-37fb25202dfa?q=80&w=2030&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size: cover;
+  border:solid 5px white;
+  border-radius: 10px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#another-gift:hover{
+  background-image: url("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeHFjcHMxaTFyZGI0NW5yZm1sMGZ6ZGN2NTYwY2ZkcjQ3bWJweGw5ZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/XLZrl9rjReTqo/giphy.gif");
+  background-size: cover;
+  transition: background-image 0.5s ease-in-out;
+}
+
+.gift-title-next{
+  margin-top: 40px;
+  margin-bottom: 5px;
+}
+
+#hot:hover{
+  background-image: url("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzVmbzZ0MTZucGY5M2ZqamFjdHBibDF2eHQwbXdhemR3N2hka3l2aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/vFKqnCdLPNOKc/giphy.gif");
+  background-size: cover;
+  transition: background-image 0.5s ease-in-out;
+}
+
+#cute:hover{
+  background-image: url("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmdjZXkwNXZ4bTliajFidThxcnVsZjk2bDcyajR0NzI3bGNqYnA4YiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/KztT2c4u8mYYUiMKdJ/giphy.gif");
+  background-size: cover;
+  transition: background-image 0.5s ease-in-out;
+}
+
+#cheers{ 
+  height: 200px;
+  width: 400px;
+  margin-top: 10px;
+  background-image: url("image/Screenshot 2025-10-08 201016.png");
+  background-size: cover;
+  border:solid 5px white;
+  border-radius: 10px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#cheers:hover{
+  background-image: url("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMjRpNng4enNwbTdlZTNuYmt4ODV5MWE5bHFyMWo0cG11ZnozZDcydiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/g9582DNuQppxC/giphy.gif");
+  background-size: cover;
+  transition: background-image 0.5s ease-in-out;
+}
+
+
+#footer{
+  margin-top: 50px;
+  padding: 10px 0;
+  background-color: lightcyan;
+  color: black;
+  border-radius: 10px;
+  text-shadow: 1px 0 5px black;
+}
